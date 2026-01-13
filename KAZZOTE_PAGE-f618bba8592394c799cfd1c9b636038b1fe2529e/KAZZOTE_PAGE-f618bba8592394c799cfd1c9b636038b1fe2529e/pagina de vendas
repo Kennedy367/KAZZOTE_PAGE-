@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>JoãoPedro | Produtos Digitais</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    background: #22c55e;
+    color: black;
+    padding: 15px 35px;
+    margin-top: 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #16a34a;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+.card p {
+    color: #cbd5f5;
+}
+
+.preco {
+    font-size: 28px;
+    margin: 15px 0;
+    color: #22c55e;
+}
+
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Transforme seus Resultados</h1>
+    <p>Aprenda, cresça e lucre com meus produtos digitais</p>
+    <a href="#produtos" class="btn">Ver Produtos</a>
+</header>
+
+<section>
+    <h2>Quem sou eu?</h2>
+    <p>Sou João Pedro, criador de conteúdos educacionais focados em estudo, produtividade e crescimento pessoal. Aqui você encontra materiais práticos, diretos ao ponto e feitos para gerar resultados reais.</p>
+</section>
+
+<section id="produtos">
+    <h2>Meus Produtos</h2>
+
+    <div class="produtos">
+        <div class="card">
+            <h3>📘 Ebook – Estudo Inteligente</h3>
+            <p>Aprenda como estudar menos e aprender mais usando métodos comprovados.</p>
+            <div class="preco">R$ 29,90</div>
+            <a href="#" class="btn">Comprar Agora</a>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Guia de Produtividade</h3>
+            <p>Organize sua rotina e aumente sua eficiência todos os dias.</p>
+            <div class="preco">R$ 19,90</div>
+            <a href="#" class="btn">Comprar Agora</a>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Mentoria Digital</h3>
+            <p>Acompanhamento para acelerar seus resultados nos estudos e na vida.</p>
+            <div class="preco">R$ 97,00</div>
+            <a href="#" class="btn">Entrar Agora</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Por que comprar comigo?</h2>
+    <p>✔ Conteúdo prático<br>
+       ✔ Resultados reais<br>
+       ✔ Acesso imediato<br>
+       ✔ Suporte e atualizações</p>
+</section>
+
+<footer>
+    © 2026 – João Pedro | Todos os direitos reservados
+</footer>
+
+</body>
+</html>
